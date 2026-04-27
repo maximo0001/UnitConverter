@@ -1,0 +1,30 @@
+﻿@page
+@using System.Security.Cryptography.X509Certificates
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<div>
+    <form method="post">
+        <input asp-for="Value" />
+        <select asp-for="FromUnit">
+            @foreach (var unit in Model.Units)
+            {
+                <option value="@unit">@unit</option>
+            }
+        </select>
+        To
+        <select asp-for="ToUnit">
+            @foreach (var unit in Model.Units)
+            {
+                <option value="@unit">@unit</option>
+            }
+        </select>
+        <button type="submit">Convert</button>
+    </form>
+    @if (Model.Result != null)
+    {
+        <p>Resultado: @Model.Result</p>
+    }
+</div>
