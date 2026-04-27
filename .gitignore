@@ -1,0 +1,62 @@
+# Build results
+
+bin/
+obj/
+
+# Visual Studio
+
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Rider
+
+.idea/
+
+# VS Code
+
+.vscode/
+
+# OS files
+
+.DS_Store
+Thumbs.db
+
+# Logs
+
+*.log
+
+# Environment variables
+
+.env
+
+# ASP.NET Core secrets
+
+secrets.json
+
+# Publish output
+
+publish/
+
+# Node modules (si después agregás frontend)
+
+node_modules/
+
+# Test results
+
+TestResults/
+
+# NuGet
+
+*.nupkg
+.nuget/
+packages/
+
+# Coverage
+
+coverage/
+*.coverage
+*.coveragexml
+
